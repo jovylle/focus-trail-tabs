@@ -1,0 +1,11 @@
+{
+  "manifest_version": 3,
+  "name": "Focus Trail Tabs",
+  "version": "1.0.0",
+  "description": "Marks your last two visited tabs so you can see where you came from while multitasking.",
+  "permissions": ["tabs", "scripting"],
+  "host_permissions": ["<all_urls>"],
+  "background": {
+    "service_worker": "background.js"
+  }
+}
